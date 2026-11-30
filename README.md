@@ -65,9 +65,16 @@
 <sub>Automatically updated from <a href="https://github.com/Ganesh-Seshagiri?tab=repositories">@Ganesh-Seshagiri</a> via GitHub Actions whenever new public repositories are pushed.</sub>
 
 <!-- PROJECTS:START -->
-
-> **Auto-synced Projects:** New public repositories pushed to `@Ganesh-Seshagiri` will automatically appear here.
-
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Ganesh-Seshagiri/hookrelay-lite"><strong>hookrelay-lite</strong></a><br/>
+  <sub>Reliable webhook delivery service built with Node.js, TypeScript, Express, PostgreSQL, and Redis</sub><br/><br/>
+  <code>TypeScript</code> · ★ 0 · <sub>Updated 2026-11-30</sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 <!-- PROJECTS:END -->
 
 <div align="center">
