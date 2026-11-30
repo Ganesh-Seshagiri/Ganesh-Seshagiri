@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Ganesh Seshagiri Cyberpunk Rooftop Banner">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070314"/>
+      <stop offset="65%" stop-color="#14092d"/>
+      <stop offset="100%" stop-color="#1e103d"/>
+    </linearGradient>
+    <linearGradient id="neonText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="rooftopGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    @keyframes rainFall {
+      0% { transform: translateY(-40px); opacity: 0; }
+      20% { opacity: 0.55; }
+      85% { opacity: 0.55; }
+      100% { transform: translateY(250px); opacity: 0; }
+    }
+    @keyframes monorail {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1040px); }
+    }
+    @keyframes courierPatrol {
+      0% { transform: translateX(64px) scaleX(1); }
+      45% { transform: translateX(770px) scaleX(1); }
+      50% { transform: translateX(770px) scaleX(-1); }
+      95% { transform: translateX(64px) scaleX(-1); }
+      100% { transform: translateX(64px) scaleX(1); }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes droneHover {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes holoFlicker {
+      0%, 89%, 93%, 100% { opacity: 1; }
+      91% { opacity: 0.45; }
+      92% { opacity: 0.9; }
+    }
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(16deg); }
+    }
+    @keyframes beacon {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    .tw1 { animation: twinkle 2.4s ease-in-out infinite; }
+    .tw2 { animation: twinkle 3.1s ease-in-out 0.9s infinite; }
+    .r1 { animation: rainFall 1.3s linear infinite; }
+    .r2 { animation: rainFall 1.6s linear 0.4s infinite; }
+    .r3 { animation: rainFall 1.15s linear 0.8s infinite; }
+    .r4 { animation: rainFall 1.45s linear 0.2s infinite; }
+    .train { animation: monorail 7.5s linear -2.8s infinite; }
+    .courier { animation: courierPatrol 12s linear -1.6s infinite; }
+    .bob { animation: bob 0.45s ease-in-out infinite; }
+    .drone { animation: droneHover 2.1s ease-in-out infinite; }
+    .holo { animation: holoFlicker 5.5s steps(1) infinite; }
+    .beacon { animation: beacon 1.6s ease-in-out infinite; }
+    .tail {
+      transform-box: fill-box;
+      transform-origin: bottom left;
+      animation: tailWag 1.8s ease-in-out infinite;
+    }
+  ]]></style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Sky -->
+    <rect width="900" height="300" fill="url(#skyGrad)"/>
+
+    <!-- Distant Neon Stars -->
+    <circle cx="72" cy="36" r="1.5" fill="#22d3ee" class="tw1"/>
+    <circle cx="195" cy="24" r="1.8" fill="#e879f9" class="tw2"/>
+    <circle cx="340" cy="40" r="1.4" fill="#ffffff" class="tw1"/>
+    <circle cx="520" cy="28" r="1.6" fill="#22d3ee" class="tw2"/>
+    <circle cx="670" cy="38" r="1.8" fill="#f43f5e" class="tw1"/>
+    <circle cx="820" cy="26" r="1.5" fill="#e879f9" class="tw2"/>
+
+    <!-- Skyline Silhouettes -->
+    <rect x="24" y="96" width="84" height="145" fill="#110828"/>
+    <rect x="122" y="64" width="102" height="177" fill="#170b36"/>
+    <rect x="240" y="108" width="76" height="133" fill="#110828"/>
+    <rect x="334" y="74" width="110" height="167" fill="#160a33"/>
+    <rect x="462" y="88" width="92" height="153" fill="#110828"/>
+    <rect x="572" y="54" width="118" height="187" fill="#170b36"/>
+    <rect x="706" y="78" width="94" height="163" fill="#13092c"/>
+    <rect x="814" y="102" width="70" height="139" fill="#110828"/>
+
+    <!-- Building Windows & Antennas -->
+    <rect x="150" y="42" width="3" height="22" fill="#4c1d95"/>
+    <circle cx="151.5" cy="40" r="3" fill="#f43f5e" class="beacon"/>
+    <rect x="615" y="30" width="3" height="24" fill="#4c1d95"/>
+    <circle cx="616.5" cy="28" r="3" fill="#22d3ee" class="beacon"/>
+
+    <rect x="138" y="86" width="10" height="6" fill="#22d3ee" opacity="0.45"/>
+    <rect x="156" y="86" width="10" height="6" fill="#22d3ee" opacity="0.25"/>
+    <rect x="138" y="102" width="10" height="6" fill="#e879f9" opacity="0.4"/>
+    <rect x="592" y="76" width="12" height="6" fill="#22d3ee" opacity="0.5"/>
+    <rect x="612" y="76" width="12" height="6" fill="#f43f5e" opacity="0.4"/>
+    <rect x="592" y="92" width="12" height="6" fill="#22d3ee" opacity="0.3"/>
+    <rect x="728" y="98" width="10" height="6" fill="#e879f9" opacity="0.45"/>
+    <rect x="746" y="98" width="10" height="6" fill="#22d3ee" opacity="0.35"/>
+
+    <!-- Digital Cyber Rain -->
+    <g opacity="0.7">
+      <line x1="92" y1="0" x2="92" y2="26" stroke="#22d3ee" stroke-width="1.4" class="r1"/>
+      <line x1="210" y1="0" x2="210" y2="22" stroke="#e879f9" stroke-width="1.4" class="r2"/>
+      <line x1="360" y1="0" x2="360" y2="28" stroke="#22d3ee" stroke-width="1.4" class="r3"/>
+      <line x1="510" y1="0" x2="510" y2="20" stroke="#e879f9" stroke-width="1.4" class="r4"/>
+      <line x1="650" y1="0" x2="650" y2="26" stroke="#22d3ee" stroke-width="1.4" class="r1"/>
+      <line x1="785" y1="0" x2="785" y2="24" stroke="#f43f5e" stroke-width="1.4" class="r2"/>
+    </g>
+
+    <!-- Elevated Monorail Track + Gliding Train -->
+    <rect x="0" y="176" width="900" height="6" fill="#2e1065"/>
+    <rect x="0" y="176" width="900" height="1.5" fill="#22d3ee" opacity="0.55"/>
+    <g class="train">
+      <g transform="translate(0,156)">
+        <rect x="0" y="0" width="170" height="20" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-width="1.8"/>
+        <rect x="14" y="6" width="26" height="7" rx="2" fill="#38bdf8"/>
+        <rect x="46" y="6" width="26" height="7" rx="2" fill="#38bdf8"/>
+        <rect x="78" y="6" width="26" height="7" rx="2" fill="#38bdf8"/>
+        <rect x="110" y="6" width="26" height="7" rx="2" fill="#a855f7"/>
+        <rect x="144" y="6" width="18" height="7" rx="3" fill="#f43f5e"/>
+        <rect x="-18" y="8" width="16" height="3" rx="1.5" fill="#22d3ee" opacity="0.5"/>
+      </g>
+    </g>
+
+    <!-- Holographic Hero Card -->
+    <g class="holo" transform="translate(46, 38)">
+      <rect width="465" height="96" rx="10" fill="#0b061d" fill-opacity="0.88" stroke="#f43f5e" stroke-width="1.8"/>
+      <rect x="10" y="10" width="8" height="8" rx="4" fill="#22d3ee"/>
+      <rect x="24" y="10" width="8" height="8" rx="4" fill="#a855f7"/>
+      <rect x="38" y="10" width="8" height="8" rx="4" fill="#f43f5e"/>
+      <text x="24" y="48" fill="url(#neonText)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="800" letter-spacing="1.5">GANESH SESHAGIRI</text>
+      <text x="24" y="72" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">BACKEND DEVELOPER  //  APIs · QUEUES · DISTRIBUTED SYSTEMS</text>
+    </g>
+
+    <!-- Right Hologram Status Pill -->
+    <g transform="translate(656, 46)">
+      <rect width="204" height="54" rx="10" fill="#0b061d" fill-opacity="0.86" stroke="#22d3ee" stroke-width="1.5"/>
+      <circle cx="22" cy="27" r="5" fill="#4ade80" class="beacon"/>
+      <text x="36" y="24" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="11" font-weight="700">SYS.STATUS: ONLINE</text>
+      <text x="36" y="40" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">@Ganesh-Seshagiri</text>
+    </g>
+
+    <!-- Rooftop Foreground -->
+    <rect x="0" y="236" width="900" height="64" fill="url(#rooftopGrad)"/>
+    <line x1="0" y1="236" x2="900" y2="236" stroke="#e879f9" stroke-width="2.2"/>
+    <line x1="0" y1="242" x2="900" y2="242" stroke="#22d3ee" stroke-width="1" stroke-dasharray="10 8" opacity="0.45"/>
+
+    <!-- Rooftop Props: Left Cyber-Cat Watching -->
+    <g transform="translate(30, 212)" shape-rendering="crispEdges">
+      <rect x="0" y="10" width="14" height="14" fill="#e879f9"/>
+      <rect x="2" y="0" width="12" height="10" fill="#e879f9"/>
+      <rect x="2" y="-3" width="3" height="3" fill="#e879f9"/>
+      <rect x="11" y="-3" width="3" height="3" fill="#e879f9"/>
+      <rect x="5" y="4" width="2" height="2" fill="#22d3ee"/>
+      <rect x="10" y="4" width="2" height="2" fill="#22d3ee"/>
+      <rect x="-8" y="18" width="8" height="3" fill="#22d3ee" class="tail"/>
+    </g>
+
+    <!-- Rooftop Props: Server Vent on Right -->
+    <g transform="translate(818, 206)">
+      <rect width="54" height="30" rx="4" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+      <line x1="8" y1="8" x2="46" y2="8" stroke="#334155" stroke-width="2"/>
+      <line x1="8" y1="15" x2="46" y2="15" stroke="#334155" stroke-width="2"/>
+      <line x1="8" y1="22" x2="46" y2="22" stroke="#334155" stroke-width="2"/>
+      <circle cx="44" cy="5" r="2" fill="#22d3ee" class="beacon"/>
+    </g>
+
+    <!-- Roaming Cyber Hover-Bike Courier + Trailing Companion Drone -->
+    <g transform="translate(0, 204)">
+      <g class="courier">
+        <g class="bob">
+        <!-- Speed glow -->
+        <rect x="-46" y="18" width="26" height="3" rx="1.5" fill="#22d3ee" opacity="0.65"/>
+        <!-- Hover-bike chassis -->
+        <rect x="-22" y="12" width="44" height="11" rx="5" fill="#1e293b" stroke="#22d3ee" stroke-width="1.8"/>
+        <circle cx="-13" cy="24" r="5" fill="#f43f5e"/>
+        <circle cx="14" cy="24" r="5" fill="#22d3ee"/>
+        <polygon points="18,12 28,17 18,22" fill="#38bdf8"/>
+        <!-- Cyber-runner rider -->
+        <rect x="-7" y="-7" width="14" height="19" rx="4" fill="#a855f7"/>
+        <rect x="-5" y="-17" width="13" height="10" rx="3" fill="#0f172a" stroke="#22d3ee" stroke-width="1.4"/>
+        <rect x="1" y="-13" width="6" height="3" rx="1" fill="#22d3ee"/>
+        <!-- Trailing companion drone -->
+        <g transform="translate(-44, -10)" class="drone">
+          <rect x="-8" y="0" width="16" height="10" rx="4" fill="#0f172a" stroke="#e879f9" stroke-width="1.4"/>
+          <circle cx="-2" cy="5" r="1.8" fill="#22d3ee"/>
+          <circle cx="4" cy="5" r="1.8" fill="#22d3ee"/>
+          <line x1="-10" y1="-3" x2="10" y2="-3" stroke="#94a3b8" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Outer Neon Border -->
+    <rect x="1" y="1" width="898" height="298" rx="15" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  </g>
+</svg>
