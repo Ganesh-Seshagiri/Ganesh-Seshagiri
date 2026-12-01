@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 62" width="900" height="62" role="img" aria-label="Backend Architecture Flow">
+  <style><![CDATA[
+    @keyframes packetOne {
+      0% { transform: translateX(0px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(174px); opacity: 0; }
+    }
+    @keyframes packetTwo {
+      0% { transform: translateX(0px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(174px); opacity: 0; }
+    }
+    .p1 { animation: packetOne 3.2s ease-in-out infinite; }
+    .p2 { animation: packetTwo 3.2s ease-in-out 1.4s infinite; }
+  ]]></style>
+
+  <rect x="1" y="1" width="898" height="60" rx="16" fill="#10131a" stroke="#222733" stroke-width="1.2"/>
+
+  <text x="24" y="35" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1">SYSTEM FLOW</text>
+
+  <!-- Node 1: REST API -->
+  <rect x="150" y="16" width="118" height="30" rx="9" fill="#171b24" stroke="#293040" stroke-width="1"/>
+  <text x="209" y="35" text-anchor="middle" fill="#f3f4f6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500">REST API</text>
+
+  <!-- Track 1 -->
+  <line x1="274" y1="31" x2="452" y2="31" stroke="#232936" stroke-width="2"/>
+  <circle cx="276" cy="31" r="3.5" fill="#0a84ff" class="p1"/>
+
+  <!-- Node 2: Redis Queue -->
+  <rect x="458" y="16" width="132" height="30" rx="9" fill="#171b24" stroke="#293040" stroke-width="1"/>
+  <text x="524" y="35" text-anchor="middle" fill="#f3f4f6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500">Redis / BullMQ</text>
+
+  <!-- Track 2 -->
+  <line x1="596" y1="31" x2="770" y2="31" stroke="#232936" stroke-width="2"/>
+  <circle cx="598" cy="31" r="3.5" fill="#30d158" class="p2"/>
+
+  <!-- Node 3: Postgres -->
+  <rect x="774" y="16" width="104" height="30" rx="9" fill="#171b24" stroke="#293040" stroke-width="1"/>
+  <text x="826" y="35" text-anchor="middle" fill="#f3f4f6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500">PostgreSQL</text>
+</svg>

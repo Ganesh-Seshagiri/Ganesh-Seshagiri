@@ -53,7 +53,7 @@ function renderProjectsBlock(repos) {
     return [
       START_MARKER,
       '',
-      '> **Auto-synced Projects:** New public repositories pushed to `@' + OWNER + '` will automatically appear here.',
+      `> **Auto-synced Projects:** Public repositories pushed to \`@${OWNER}\` appear here automatically.`,
       '',
       END_MARKER,
     ].join('\n');
@@ -62,7 +62,7 @@ function renderProjectsBlock(repos) {
   const cards = repos.map((repo) => {
     const name = escapeHtml(repo.name);
     const url = escapeHtml(repo.html_url);
-    const desc = escapeHtml(repo.description || 'Backend engineering project.');
+    const desc = escapeHtml(repo.description || 'Public repository on GitHub.');
     const lang = repo.language ? `<code>${escapeHtml(repo.language)}</code>` : '<code>Code</code>';
     const stars = Number(repo.stargazers_count || 0);
     const updated = formatDate(repo.pushed_at);
@@ -71,7 +71,7 @@ function renderProjectsBlock(repos) {
       `<td width="50%" valign="top">`,
       `  <a href="${url}"><strong>${name}</strong></a><br/>`,
       `  <sub>${desc}</sub><br/><br/>`,
-      `  ${lang} · ★ ${stars} · <sub>Updated ${updated}</sub>`,
+      `  ${lang} · ★ ${stars} · <sub>${updated}</sub>`,
       `</td>`,
     ].join('\n');
   });
