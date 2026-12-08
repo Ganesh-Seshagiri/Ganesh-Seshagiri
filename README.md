@@ -2,9 +2,11 @@
   <img src="./assets/terminal-header.svg" alt="Ganesh Seshagiri — Backend Developer" width="100%" />
 </div>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-44403C?style=flat-square&logo=vercel&logoColor=white)](https://sganesh.pages.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sganesh15)
-[![Email](https://img.shields.io/badge/Email-DC2626?style=flat-square&logo=gmail&logoColor=white)](mailto:heygannu15@gmail.com)
+<p>
+  <a href="https://sganesh.pages.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-44403C?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sganesh15" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:heygannu15@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-DC2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 #### Skills
 
