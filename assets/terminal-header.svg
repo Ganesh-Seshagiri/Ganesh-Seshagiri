@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" width="820" height="265" role="img" aria-label="Ganesh Seshagiri — Backend Developer">
+  <defs>
+    <pattern id="mocha-hatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#362e2a" stroke-width="1.5" />
+    </pattern>
+  </defs>
+
+  <rect width="820" height="265" rx="12" fill="#2c2623" />
+  <rect width="820" height="265" rx="12" fill="url(#mocha-hatch)" />
+  <rect x="0.75" y="0.75" width="818.5" height="263.5" rx="11.5" fill="none" stroke="#4d413b" stroke-width="1.5" />
+
+  <!-- Terminal Window Header -->
+  <circle cx="32" cy="24" r="4.5" fill="#f87171" />
+  <circle cx="48" cy="24" r="4.5" fill="#fbbf24" />
+  <circle cx="64" cy="24" r="4.5" fill="#34d399" />
+  <text x="84" y="28" fill="#a8a29e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">GET /api/v1/ganesh</text>
+  <text x="792" y="28" text-anchor="end" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">200 OK</text>
+  <line x1="20" y1="40" x2="800" y2="40" stroke="#403631" />
+
+  <!-- Name & Bio -->
+  <text x="28" y="68" fill="#fafaf9" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">
+    Ganesh Seshagiri <tspan fill="#a8a29e" font-weight="400">· Backend Developer</tspan>
+  </text>
+  <text x="28" y="92" fill="#d6d3d1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5">
+    Fresher backend developer building REST APIs, auth flows, and database-backed services — looking for my first role.
+  </text>
+
+  <!-- JSON Spec Block -->
+  <rect x="28" y="108" width="764" height="136" rx="8" fill="#221d1a" fill-opacity="0.92" stroke="#433933" />
+  <text x="46" y="131" fill="#a8a29e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">{</text>
+  <text x="64" y="149" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">"role"<tspan fill="#a8a29e">: </tspan><tspan fill="#f5f5f4">"Backend Developer (Fresher)"</tspan><tspan fill="#a8a29e">,</tspan></text>
+  <text x="64" y="167" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">"focus"<tspan fill="#a8a29e">: </tspan><tspan fill="#f5f5f4">"REST APIs, Databases, Auth &amp; Validation"</tspan><tspan fill="#a8a29e">,</tspan></text>
+  <text x="64" y="185" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">"links"<tspan fill="#a8a29e">: { </tspan><tspan fill="#fdba74">"portfolio"</tspan><tspan fill="#a8a29e">: </tspan><tspan fill="#e7e5e4">"https://sganesh.pages.dev/"</tspan><tspan fill="#a8a29e">,</tspan></text>
+  <text x="128" y="203" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">"linkedin"<tspan fill="#a8a29e">: </tspan><tspan fill="#e7e5e4">"https://www.linkedin.com/in/sganesh15"</tspan><tspan fill="#a8a29e">,</tspan></text>
+  <text x="128" y="221" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">"email"<tspan fill="#a8a29e">: </tspan><tspan fill="#e7e5e4">"heygannu15@gmail.com"</tspan><tspan fill="#a8a29e"> }</tspan></text>
+  <text x="46" y="236" fill="#a8a29e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">}</text>
+</svg>

@@ -2,7 +2,9 @@ name: Update Dynamic Projects
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '0 * * * *'
+  repository_dispatch:
+    types: [repo-updated]
   workflow_dispatch:
   push:
     branches:
