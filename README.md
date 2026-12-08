@@ -17,7 +17,14 @@
 #### Projects <sub>· Auto-synced</sub>
 
 <!-- PROJECTS:START -->
-| Repository | Summary | Stack | Updated |
-| :--- | :--- | :--- | :--- |
-| **[Fullstack_ledger](https://github.com/Ganesh-Seshagiri/Fullstack_ledger)** | A simple banking and transaction ledger web app. You can create accounts, check balances, transfer money… | `Node.js` `Express` `MongoDB` | `2026-12-08` |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Ganesh-Seshagiri/Fullstack_ledger"><strong>Fullstack_ledger</strong></a><br/>
+  <sub>Public repository on GitHub.</sub><br/><br/>
+  <code>TypeScript</code> · ★ 0 · <sub>2026-12-08</sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 <!-- PROJECTS:END -->
