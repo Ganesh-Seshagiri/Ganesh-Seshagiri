@@ -1,33 +1,23 @@
 <div align="center">
-  <a href="https://sganesh.pages.dev/">
-    <img src="./assets/bento-header.svg" alt="Ganesh Seshagiri — Building reliable backend systems." width="100%" />
-  </a>
+  <img src="./assets/terminal-header.svg" alt="Ganesh Seshagiri — Backend Developer" width="100%" />
 </div>
 
-<div align="center">
-  <img src="./assets/pipeline-minimal.svg" alt="System Flow: REST API -> Redis / BullMQ -> PostgreSQL" width="100%" />
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-44403C?style=flat-square&logo=vercel&logoColor=white)](https://sganesh.pages.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sganesh15)
+[![Email](https://img.shields.io/badge/Email-DC2626?style=flat-square&logo=gmail&logoColor=white)](mailto:heygannu15@gmail.com)
 
-<br/>
+#### Skills
 
-### Selected Projects <sub>· <a href="https://github.com/Ganesh-Seshagiri?tab=repositories">View All →</a></sub>
+| Area | Stack |
+| :--- | :--- |
+| **Languages & Runtime** | JavaScript, TypeScript, Node.js |
+| **Backend & Databases** | Backend Development, Express, PostgreSQL, MongoDB |
+| **Security & Validation** | Authentication & Authorization (JWT), Zod |
+
+#### Projects <sub>· Auto-synced</sub>
 
 <!-- PROJECTS:START -->
-
-> **Auto-synced Projects:** Public repositories pushed to `@Ganesh-Seshagiri` appear here automatically.
-
+| Repository | Summary | Stack | Updated |
+| :--- | :--- | :--- | :--- |
+| **[Fullstack_ledger](https://github.com/Ganesh-Seshagiri/Fullstack_ledger)** | A simple banking and transaction ledger web app. You can create accounts, check balances, transfer money… | `Node.js` `Express` `MongoDB` | `2026-12-08` |
 <!-- PROJECTS:END -->
-
-<br/>
-
-<div align="center">
-  <a href="https://sganesh.pages.dev/"><img src="./assets/dock-portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Ganesh-Seshagiri?tab=repositories"><img src="./assets/dock-github.svg" alt="Repositories" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sganesh15"><img src="./assets/dock-linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;&nbsp;
-  <a href="mailto:heygannu15@gmail.com"><img src="./assets/dock-email.svg" alt="Email" height="40" /></a>
-</div>
-
-<div align="center">
-  <br/>
-  <sub>Minimal Bento · Auto-synced via GitHub Actions · © 2026 Ganesh Seshagiri</sub>
-</div>
