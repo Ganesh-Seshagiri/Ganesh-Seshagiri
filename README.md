@@ -21,5 +21,5 @@
 <!-- PROJECTS:START -->
 | Repository | Summary | Stack | Updated |
 | :--- | :--- | :--- | :--- |
-| **[Fullstack_ledger](https://github.com/Ganesh-Seshagiri/Fullstack_ledger)** | A simple banking and transaction ledger web app. You can create accounts, check balances, transfer money… | `Node.js` `Express` `MongoDB` | `2026-12-08` |
+| **[Fullstack_ledger](https://github.com/Ganesh-Seshagiri/Fullstack_ledger)** | Website Url | `Node.js` `Express` `MongoDB` | `2026-12-08` |
 <!-- PROJECTS:END -->
