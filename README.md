@@ -21,5 +21,6 @@
 <!-- PROJECTS:START -->
 | Repository | Summary | Stack | Updated |
 | :--- | :--- | :--- | :--- |
+| **[url-shortener](https://github.com/Ganesh-Seshagiri/url-shortener)** | A simple Node.js URL shortener application that converts long URLs into short, shareable links and redirects… | `Node.js` `Express` `PostgreSQL` | `2026-12-09` |
 | **[Fullstack_ledger](https://github.com/Ganesh-Seshagiri/Fullstack_ledger)** | Website Url | `Node.js` `Express` `MongoDB` | `2026-12-08` |
 <!-- PROJECTS:END -->
